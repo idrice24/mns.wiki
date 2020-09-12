@@ -1,17 +1,19 @@
-Welcome to the MNS wiki!
-## how to integrate postgreSQl with my Api Apps we just need to create a file called application.property where you will enter the url link to the data base and the user name and password for authentification. as shown
+# Welcome to the MNS wiki!
+ how to integrate postgreSQl with 
+## INSTALL AND RUN POSTGRESQL ON PC.
+my Api Apps we just need to create a file called application.property where you will enter the url link to the data base and the user name and password for authentification. as shown
 spring.datasource.url= jdbc:postgresql://localhost:5432/testdb?useSSL=false
 
 spring.datasource.username=postgres
 spring.datasource.password=123456789
-# The SQL dialect makes Hibernate generate better SQL for the chosen database
+ The SQL dialect makes Hibernate generate better SQL for the chosen database
 spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.PostgreSQLDialect
 
-# Disable feature detection by this undocumented parameter.
-# Check the org.hibernate.engine.jdbc.internal.JdbcServiceImpl.configure method for more details.
+ Disable feature detection by this undocumented parameter.
+ Check the org.hibernate.engine.jdbc.internal.JdbcServiceImpl.configure method for more details.
 spring.jpa.properties.hibernate.temp.use_jdbc_metadata_defaults = false
 
-# Because detection is disabled you have to set correct dialect by hand.
+ Because detection is disabled you have to set correct dialect by hand.
 spring.jpa.database-platform=org.hibernate.dialect.PostgreSQL9Dialect
 
 
