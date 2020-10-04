@@ -53,4 +53,4 @@ where path is the script file path.
 1. You can now configure Media Servers to connect to the db 
 
 ## Link for documentations
-- [Testing your Angular application helps you check that your app is working as you expect](https://angular.io/guide/testing)
+- Testing your Angular application helps you check that your app is working as you expect [link](https://angular.io/guide/testing)
