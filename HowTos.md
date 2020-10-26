@@ -9,4 +9,5 @@
 1. Implement your **Component** class ie. ManageUserComponent.component.ts  and User Array
 1. Design your **HTML** with p-table 
 1. Restart Watching your app --> npm run start
-NB: Same process when we use any PRIMENG Component -->  NICE 
+
+**NB**: Same process when we use any PRIMENG Component -->  NICE  --> **We have to keep it on our mind**
