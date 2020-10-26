@@ -8,3 +8,4 @@
 1. Define your **Model** class e. User.ts
 1. Implement your **Component** class ie. ManageUserComponent.component.ts  and User Array
 1. Design your **HTML** with p-table 
+1. Restart Watching your app --> npm run start
