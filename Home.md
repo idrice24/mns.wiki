@@ -73,4 +73,4 @@ npm install font-awesome --save
 ```ts
 npm install @angular/cdk --save
 ```
-
+to see any PrimeNg demo Functions [click](https://github.com/idrice24/mns.wiki.git)
