@@ -61,4 +61,16 @@ steps
 ```ts
 npm install primeng --save
 ```
+1. Install Prime Icon
+```ts
+npm install primeicons --save
+```
+1. Install Font Awesome
+```ts
+npm install font-awesome --save
+```
+1. Install Angular CDK
+```ts
+npm install @angular/cdk --save
+```
 
