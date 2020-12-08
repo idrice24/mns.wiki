@@ -54,3 +54,11 @@ where path is the script file path.
 
 ## Link for documentations
 - Testing your Angular application helps you check that your app is working as you expect [link](https://angular.io/guide/testing)
+
+## How to itegrate PRIMENG in your project
+steps
+1. Install PrimeNg
+```ts
+npm install primeng --save
+```
+
